@@ -1,0 +1,16 @@
+# Dependencies and build products (belong to the upstream repo)
+node_modules/
+dist/
+
+# Local service artifacts
+service-logs/
+install-services.log
+tools/nssm-2.24/
+
+# Generated update state
+everything-local-update.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
